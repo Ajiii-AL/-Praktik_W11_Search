@@ -1,0 +1,6 @@
+D:/VSCODE/TugasW11/cmake-build-debug/CMakeFiles/TugasW11.dir
+D:/VSCODE/TugasW11/cmake-build-debug/CMakeFiles/SeqSearchWithSentinel.dir
+D:/VSCODE/TugasW11/cmake-build-debug/CMakeFiles/BinarySearch.dir
+D:/VSCODE/TugasW11/cmake-build-debug/CMakeFiles/Latihan1.dir
+D:/VSCODE/TugasW11/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/VSCODE/TugasW11/cmake-build-debug/CMakeFiles/rebuild_cache.dir

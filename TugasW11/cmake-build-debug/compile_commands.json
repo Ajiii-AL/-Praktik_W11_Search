@@ -1,0 +1,26 @@
+[
+{
+  "directory": "D:/VSCODE/TugasW11/cmake-build-debug",
+  "command": "\"D:\\Clion\\CLion 2026.2.2\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\TugasW11.dir\\ContohSeqSearch.c.obj -c D:\\VSCODE\\TugasW11\\ContohSeqSearch.c",
+  "file": "D:/VSCODE/TugasW11/ContohSeqSearch.c",
+  "output": "D:/VSCODE/TugasW11/cmake-build-debug/CMakeFiles/TugasW11.dir/ContohSeqSearch.c.obj"
+},
+{
+  "directory": "D:/VSCODE/TugasW11/cmake-build-debug",
+  "command": "\"D:\\Clion\\CLion 2026.2.2\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\SeqSearchWithSentinel.dir\\SeqSearchWithSentinel.c.obj -c D:\\VSCODE\\TugasW11\\SeqSearchWithSentinel.c",
+  "file": "D:/VSCODE/TugasW11/SeqSearchWithSentinel.c",
+  "output": "D:/VSCODE/TugasW11/cmake-build-debug/CMakeFiles/SeqSearchWithSentinel.dir/SeqSearchWithSentinel.c.obj"
+},
+{
+  "directory": "D:/VSCODE/TugasW11/cmake-build-debug",
+  "command": "\"D:\\Clion\\CLion 2026.2.2\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\BinarySearch.dir\\BinarySearch.c.obj -c D:\\VSCODE\\TugasW11\\BinarySearch.c",
+  "file": "D:/VSCODE/TugasW11/BinarySearch.c",
+  "output": "D:/VSCODE/TugasW11/cmake-build-debug/CMakeFiles/BinarySearch.dir/BinarySearch.c.obj"
+},
+{
+  "directory": "D:/VSCODE/TugasW11/cmake-build-debug",
+  "command": "\"D:\\Clion\\CLion 2026.2.2\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\Latihan1.dir\\Latihan1.c.obj -c D:\\VSCODE\\TugasW11\\Latihan1.c",
+  "file": "D:/VSCODE/TugasW11/Latihan1.c",
+  "output": "D:/VSCODE/TugasW11/cmake-build-debug/CMakeFiles/Latihan1.dir/Latihan1.c.obj"
+}
+]
